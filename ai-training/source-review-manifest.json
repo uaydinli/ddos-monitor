@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "dataset_kind": "source_review_manifest",
+  "repository": "uaydinli/ddos-monitor",
+  "reviewed_at": "2026-12-17",
+  "source_snapshot_commit": "6bd44a368586fea0d914d1aa0f86f2d3dc09f694",
+  "source_snapshot_tree_sha": "48dfc64f98ffcd728cf510649f12b33a067ed557",
+  "inventory": {
+    "tracked_files": 2,
+    "source_artifacts": 0,
+    "corpus_covered_source_files": 0,
+    "indirectly_covered_source_files": 0,
+    "restricted_source_files": 0,
+    "excluded_source_files": 0,
+    "generated_dataset_artifacts": 2,
+    "corpus_records": 0,
+    "unique_chunk_ids": 0,
+    "unique_corpus_source_paths": 0
+  },
+  "review_result": "The default branch contains only the AI-training overview and an empty corpus file. No technical source, code, configuration, documentation, test or operational evidence files are present. The repository has only the main branch in the accessible branch listing. No synthetic training records were generated.",
+  "export_policy": "There is no technical corpus to export. Keep the empty corpus and repository overview as inventory metadata only until source artifacts are added and reviewed.",
+  "exclusions_policy": [
+    "Do not generate synthetic technical facts to populate an empty repository.",
+    "Do not infer source content from the repository name or adjacent repositories."
+  ],
+  "external_sources": [],
+  "files": [
+    {
+      "path": "ai-training/corpus.jsonl",
+      "blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "disposition": "generated-dataset-artifact",
+      "chunk_ids": [],
+      "reason": "Empty corpus placeholder; no source records."
+    },
+    {
+      "path": "ai-training/overview.jsonl",
+      "blob_sha": "d5cfe82597c60ad05c86a3930ee94236edd431af",
+      "size_bytes": 1468,
+      "disposition": "generated-dataset-artifact",
+      "chunk_ids": [],
+      "reason": "Repository inventory metadata."
+    }
+  ],
+  "branch_inventory": [
+    {
+      "name": "main",
+      "commit": "6bd44a368586fea0d914d1aa0f86f2d3dc09f694"
+    }
+  ]
+}
